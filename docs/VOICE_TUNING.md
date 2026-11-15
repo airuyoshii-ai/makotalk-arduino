@@ -35,7 +35,7 @@ say("いか'がでしょうか", 130, 100, 70);
 
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
-| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) | `いか'がでしょうか` | 130／100／70 | 比較の起点 |
+| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) / [同梱WAV](samples/voice_tuning/01_base_130.wav) | `いか'がでしょうか` | 130／100／70 | 比較の起点 |
 | [ゆっくり](https://airuyoshii-ai.github.io/makotalk-arduino/#07_slow) | `いか'がでしょうか` | 80／100／70 | 速さだけ下げた違い |
 | [速く](https://airuyoshii-ai.github.io/makotalk-arduino/#08_fast) | `いか'がでしょうか` | 200／100／70 | 数字どおりの時間比にはならない点 |
 
@@ -48,7 +48,7 @@ PC上で実ライブラリを動かした結果、長さは基準が0.99秒、�
 
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
-| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#04_hello_base) | `こんにちわ` | 130／100／70 | 比較の起点 |
+| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#04_hello_base) / [同梱WAV](samples/voice_tuning/04_hello_base.wav) | `こんにちわ` | 130／100／70 | 比較の起点 |
 | [低く](https://airuyoshii-ai.github.io/makotalk-arduino/#09_low) | `こんにちわ` | 130／70／70 | 高さだけ下げた違い |
 | [高く](https://airuyoshii-ai.github.io/makotalk-arduino/#10_high) | `こんにちわ` | 130／140／70 | 高さだけ上げた違い |
 
@@ -60,7 +60,7 @@ if (!mspeak("いか'がでしょうか")) Serial.println(mlastError());
 ```
 
 `msetVolume`で音量を指定します。数字を上げても出力の制限が働くため、スピーカーから出る音の大きさを保証する値ではありません。
-Web試聴の[優しさを狙った例](https://airuyoshii-ai.github.io/makotalk-arduino/#03_gentle)は「いか'がでしょうか?」、設定115／94／60です。
+Web試聴の[優しさを狙った例](https://airuyoshii-ai.github.io/makotalk-arduino/#03_gentle) / [同梱WAV](samples/voice_tuning/03_gentle.wav)は「いか'がでしょうか?」、設定115／94／60です。
 速さ・高さも変えているので、音量だけの比較には使わないでください。
 
 ## 記号で声の上がり下がりを変える
@@ -72,21 +72,21 @@ Web試聴の[優しさを狙った例](https://airuyoshii-ai.github.io/makotalk-
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
 | [位置を指定しない](https://airuyoshii-ai.github.io/makotalk-arduino/#12_no_accent) | `いかがでしょうか` | 130／100／70 | `'`を入れない読み |
-| [「か」のあと](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) | `いか'がでしょうか` | 130／100／70 | 声が下がる位置 |
+| [「か」のあと](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) / [同梱WAV](samples/voice_tuning/01_base_130.wav) | `いか'がでしょうか` | 130／100／70 | 声が下がる位置 |
 | [「い」のあと](https://airuyoshii-ai.github.io/makotalk-arduino/#13_accent_pos) | `い'かがでしょうか` | 130／100／70 | `'`を移した違い |
 
 ### 語尾を上げる
 
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
-| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) | `いか'がでしょうか` | 130／100／70 | 比較の起点 |
+| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#01_base_130) / [同梱WAV](samples/voice_tuning/01_base_130.wav) | `いか'がでしょうか` | 130／100／70 | 比較の起点 |
 | [疑問の形](https://airuyoshii-ai.github.io/makotalk-arduino/#02_question) | `いか'がでしょうか?` | 130／100／70 | `?`を付けた語尾 |
 
 ### 強調する
 
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
-| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#04_hello_base) | `こんにちわ` | 130／100／70 | 比較の起点 |
+| [基準](https://airuyoshii-ai.github.io/makotalk-arduino/#04_hello_base) / [同梱WAV](samples/voice_tuning/04_hello_base.wav) | `こんにちわ` | 130／100／70 | 比較の起点 |
 | [強調](https://airuyoshii-ai.github.io/makotalk-arduino/#05_hello_excl) | `こんにちわ!` | 130／100／70 | `!`で高く、短くなる違い |
 
 ### 間を入れる
@@ -107,7 +107,7 @@ sayGentle("いか'がでしょうか?");
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
 | [疑問の形](https://airuyoshii-ai.github.io/makotalk-arduino/#02_question) | `いか'がでしょうか?` | 130／100／70 | 同じ文の比較の起点 |
-| [優しさを狙う](https://airuyoshii-ai.github.io/makotalk-arduino/#03_gentle) | `いか'がでしょうか?` | 115／94／60 | 少しゆっくり、低く、小さくする組み合わせ |
+| [優しさを狙う](https://airuyoshii-ai.github.io/makotalk-arduino/#03_gentle) / [同梱WAV](samples/voice_tuning/03_gentle.wav) | `いか'がでしょうか?` | 115／94／60 | 少しゆっくり、低く、小さくする組み合わせ |
 
 「優しい」は設定の狙いです。実機での聴感は未確認です。
 PC上で実ライブラリを動かした結果、配布データの基準音声（`いか'がでしょうか`、130／100／70）は0.99秒・声の高さの中央値192Hz、優しさを狙った音声は1.10秒・187Hzでした。
@@ -122,7 +122,7 @@ sayHappy("こんにちわ!");
 | 音声 | かな文字列 | 設定 | 聴きどころ |
 |---|---|---|---|
 | [強調だけ](https://airuyoshii-ai.github.io/makotalk-arduino/#05_hello_excl) | `こんにちわ!` | 130／100／70 | `!`で高さが大きく上がる例 |
-| [嬉しさを狙う](https://airuyoshii-ai.github.io/makotalk-arduino/#06_hello_happy) | `こんにちわ!` | 138／75／70 | 高さの設定を下げて強調と組み合わせる狙い |
+| [嬉しさを狙う](https://airuyoshii-ai.github.io/makotalk-arduino/#06_hello_happy) / [同梱WAV](samples/voice_tuning/06_hello_happy.wav) | `こんにちわ!` | 138／75／70 | 高さの設定を下げて強調と組み合わせる狙い |
 
 `!`が高すぎるときは、高さの設定を下げて試します。嬉しく聞こえるかは実機未確認です。
 PC上で実ライブラリを動かした結果、声の高さの中央値は強調だけの例が415Hz、嬉しさを狙った例が313Hzでした。
@@ -194,6 +194,6 @@ say("いか'がでしょうか?", 130, 100, 70);
 声の上がり下がりの大きさの独立設定、句ごとのプリセット、音素ごとの長さは今後の拡張案です。
 現在は未実装で、対応を約束するものではありません。他のボード・他の声への対応も今後の検討です。
 
-試聴音声は[Webの聴き比べページ](https://airuyoshii-ai.github.io/makotalk-arduino/)にあります。ライブラリZIPに聴き比べ用WAVは含みません。
+試聴音声は[Webの聴き比べページ](https://airuyoshii-ai.github.io/makotalk-arduino/)にあります。ライブラリZIPには基準・優しさ・あいさつの基準・嬉しさを狙う代表4本のWAVと[クレジット](samples/voice_tuning/CREDIT.txt)を収録し、残り9本はWebで試聴できます。
 仕様・実測値・用語と再生成の記録は、[v2.1.1時点の開発資料](https://github.com/airuyoshii-ai/makotalk-arduino/tree/v2.1.1/tests/voice_tuning)に保存しています。
 提供音声とPC再生成の完全一致確認は不合格でした。その結果と未確認事項も同資料に残しています。

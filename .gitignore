@@ -14,3 +14,6 @@ __pycache__/
 *.wav
 *.zip
 *.mp4
+
+# Original listening samples approved for distribution.
+!/docs/samples/voice_tuning/*.wav

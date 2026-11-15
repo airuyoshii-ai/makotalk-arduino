@@ -66,9 +66,11 @@ void loop() {}
 
 ## 更新の方法
 
-[最新版リリース](https://github.com/airuyoshii-ai/makotalk-arduino/releases/latest)の利用者向けZIPを取得します。音声サンプルは[Webで試聴](https://airuyoshii-ai.github.io/makotalk-arduino/)でき、ZIPには含みません。
+[最新版リリース](https://github.com/airuyoshii-ai/makotalk-arduino/releases/latest)の利用者向けZIPを取得します。ZIPには音声辞書と代表4本のサンプルWAVを収録し、残り9本は[Webで試聴](https://airuyoshii-ai.github.io/makotalk-arduino/)できます。
 Arduino IDEで導入時と同じ「.ZIP形式のライブラリをインストール」を選び、上書き確認が出たら許可します。
 既存版があるため拒否される場合は、旧MakoTalkをスケッチブックのlibraries外へ退避してから再導入し、スケッチ例のExpressiveSpeakを確認します。
+
+同梱サンプル：[基準](docs/samples/voice_tuning/01_base_130.wav) ／ [優しさ](docs/samples/voice_tuning/03_gentle.wav) ／ [あいさつの基準](docs/samples/voice_tuning/04_hello_base.wav) ／ [嬉しさ](docs/samples/voice_tuning/06_hello_happy.wav)。音声のクレジットは[同じフォルダー](docs/samples/voice_tuning/CREDIT.txt)にあります。
 
 ## 入力できるもの
 
