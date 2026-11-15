@@ -105,3 +105,5 @@ Arduino IDEで導入時と同じ「.ZIP形式のライブラリをインスト�
 - [検証結果と未確認範囲](docs/VALIDATION.md)
 - [変更履歴](CHANGELOG.md)
 - [改善提案（GitHub）](https://github.com/airuyoshii-ai/makotalk-arduino/blob/main/CONTRIBUTING.md)
+
+公開済みタグは削除・移動せず、訂正は新しい版で行います。

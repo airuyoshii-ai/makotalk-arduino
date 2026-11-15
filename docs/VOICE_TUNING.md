@@ -40,7 +40,7 @@ say("いか'がでしょうか", 130, 100, 70);
 | [速く](https://airuyoshii-ai.github.io/makotalk-arduino/#08_fast) | `いか'がでしょうか` | 200／100／70 | 数字どおりの時間比にはならない点 |
 
 PC上で実ライブラリを動かした結果、長さは基準が0.99秒、ゆっくりが1.49秒、速くが0.76秒でした。
-この値は配布された[実測一覧](https://github.com/airuyoshii-ai/makotalk-arduino/blob/v2.1.1/docs/samples/voice_tuning/measured.csv)の値です。母音などの短さに下限があるため、速さの数字の比だけでは長さが決まりません。
+この値は配布された[実測一覧](https://github.com/airuyoshii-ai/makotalk-arduino/blob/295b3bc693b53baa6f2c75789477696612253250/docs/samples/voice_tuning/measured.csv)の値です。母音などの短さに下限があるため、速さの数字の比だけでは長さが決まりません。
 
 ### 高さを聴き比べる
 
@@ -195,5 +195,11 @@ say("いか'がでしょうか?", 130, 100, 70);
 現在は未実装で、対応を約束するものではありません。他のボード・他の声への対応も今後の検討です。
 
 試聴音声は[Webの聴き比べページ](https://airuyoshii-ai.github.io/makotalk-arduino/)にあります。ライブラリZIPには基準・優しさ・あいさつの基準・嬉しさを狙う代表4本のWAVと[クレジット](samples/voice_tuning/CREDIT.txt)を収録し、残り9本はWebで試聴できます。
-仕様・実測値・用語と再生成の記録は、[v2.1.1時点の開発資料](https://github.com/airuyoshii-ai/makotalk-arduino/tree/v2.1.1/tests/voice_tuning)に保存しています。
+仕様・実測値・用語と再生成の記録は、[v2.1.1時点の開発資料](https://github.com/airuyoshii-ai/makotalk-arduino/tree/295b3bc693b53baa6f2c75789477696612253250/tests/voice_tuning)に保存しています。
 提供音声とPC再生成の完全一致確認は不合格でした。その結果と未確認事項も同資料に残しています。
+
+## 音声差分・署名・実操作の未確認事項
+
+配布WAV13本とPCで再生成した音声データは、PCM（音の波形を数値で並べたデータ）で6本が完全一致し、7本は各1サンプルの値が1異なりました。この差の聴感への影響は、実機聴取まで未確認です。コンパイラー・OS・計算の丸めとの因果関係は断定していません。
+WAVのC2PA区画（ファイルの来歴を記録する追加情報）は、生成元の記録とClaude側の提供処理に整合しますが、署名の検証は未実施です。区画を含め、同梱WAVはWeb原本から変更していません。
+Arduino IDEでの実操作、スケッチ例メニューの表示、旧版への上書き導入は未確認です。既存のCLI導入・ビルド確認とは区別してください。
