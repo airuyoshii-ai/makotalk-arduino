@@ -6,3 +6,4 @@
 tests export-ignore
 CONTRIBUTING.md export-ignore
 SOURCE_MANIFEST.json export-ignore
+tools export-ignore
