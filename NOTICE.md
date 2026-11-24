@@ -10,17 +10,16 @@ MakoTalk原著作者：**まこと（Makoto）**。
 MakoTalk Community License 1.0で提供します。
 過去に有効に与えたCC BY 4.0等の許諾を撤回するものではありません。
 
-次の既存CC BY 4.0表示は、そのファイル／部分の別条件として保持します。
+2.2.0から、次のファイル／部分もMakoTalk Community License 1.0へ統一しました。
 
 - `src/MakoTalkImage.h` / `src/MakoTalkImage.cpp`
 - `src/MakoTalkVoiceInfo.h`
 - `src/port_store.h`
 - `src/voices/default/voice_image.h`のラッパーコード部分のみ
 
-これらをその既存許諾で利用する権利に、企業相談制を追加して制限しません。
-ライブラリ全体やその他の対象部分を使う場合の条件とは区別してください。
+2.1.2以前の配布物に含まれるこれらのファイルについて、すでに付与したCC BY 4.0の許諾は存続します（[LICENSE](LICENSE)第6項）。
+2.2.0以降の版のこれらのファイルには、MakoTalk Community License 1.0を適用します。
 著作者表示：まこと。変更履歴は[CHANGELOG.md](CHANGELOG.md)。
-[CC BY 4.0の条件と参照先](LICENSES/CC-BY-4.0.md)
 
 ## 同梱音声
 

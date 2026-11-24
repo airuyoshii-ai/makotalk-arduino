@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC-BY-4.0
+// SPDX-License-Identifier: LicenseRef-MakoTalk-Community-1.0
 // ============================================================================
 //  port_store.h — 「クレジット告知済み」フラグの保存 (機種依存部)
 //

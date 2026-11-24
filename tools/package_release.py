@@ -1,4 +1,4 @@
-"""v1.0.0 / 2026-11-15 23:15 JST: create or inspect the user ZIP using committed Git data."""
+"""v1.1.0 / 2026-11-24 14:27 JST: create or inspect the user ZIP using committed Git data."""
 import argparse
 import hashlib
 import io
@@ -66,10 +66,16 @@ def main():
             raise ValueError('Unexpected distribution file: ' + name)
         if content != git('show', commit + ':' + name):
             raise ValueError('Archive content differs from Git: ' + name)
-    wavs = {Path(n).name for n in reference if n.endswith('.wav')}
-    if wavs != SAMPLES or any('docs/samples/voice_tuning/' + n not in reference for n in SAMPLES):
+    if 'LICENSES/CC-BY-4.0.md' in tree:
+        raise ValueError('Obsolete CC BY license description must not exist')
+    legacy_spdx = [n for n in sorted(tree) if n.startswith('src/')
+                   and b'SPDX-License-Identifier: CC-BY-4.0' in git('show', commit + ':' + n)]
+    if legacy_spdx:
+        raise ValueError('Legacy CC BY SPDX remains in src/: ' + ', '.join(legacy_spdx))
+    wavs = {n for n in reference if n.endswith('.wav')}
+    if wavs != {'docs/samples/voice_tuning/' + n for n in SAMPLES}:
         raise ValueError('The distribution must contain exactly the four approved WAVs')
-    required = roots | {'LICENSES/CC-BY-4.0.md', 'voices/default/NOTICE.md',
+    required = roots | {'voices/default/NOTICE.md',
         'docs/samples/voice_tuning/CREDIT.txt', 'examples/MinimalSpeak/MinimalSpeak.ino',
         'examples/ExpressiveSpeak/ExpressiveSpeak.ino'}
     if not required <= reference.keys():
@@ -83,7 +89,8 @@ def main():
             f.write(supplied)
     report = {'passed': True, 'ref': args.ref, 'commit': commit, 'version': expected,
         'acceptance': 'CRC and every file path/content must match git archive; container bytes may differ',
-        'container_bytes_identical': supplied == canonical, 'all_file_contents_identical': True,
+        'container_bytes_identical': supplied == canonical, 'all_file_contents_identical': True, 'obsolete_cc_by_file_absent': True,
+        'no_cc_by_spdx_in_src': True,
         'included_files': sorted(contents), 'excluded_files': sorted(tree - contents.keys()),
         'zip_bytes': len(supplied), 'zip_sha256': hashlib.sha256(supplied).hexdigest(),
         'file_sha256': {n: hashlib.sha256(b).hexdigest() for n, b in sorted(contents.items())}}

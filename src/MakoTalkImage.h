@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC-BY-4.0
+// SPDX-License-Identifier: LicenseRef-MakoTalk-Community-1.0
 // ============================================================================
 //  MakoTalkImage.h — 著作情報付き音声辞書イメージ (MKTV v3) のローダー
 //

@@ -1,4 +1,4 @@
-// SPDX-License-Identifier: CC-BY-4.0
+// SPDX-License-Identifier: LicenseRef-MakoTalk-Community-1.0
 // ============================================================================
 //  MakoTalkVoiceInfo.h — 音声辞書ごとの著作・クレジット情報
 //
