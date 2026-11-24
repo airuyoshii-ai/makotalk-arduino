@@ -24,7 +24,7 @@ void setup() {
 void loop() {}
 ```
 
-> **日本語版 2.2.0**。ソフトウェア利用条件は[LICENSE](LICENSE)、第三者素材・別条件は[NOTICE.md](NOTICE.md)を確認してください。
+> **日本語版 2.1.3**。ソフトウェア利用条件は[LICENSE](LICENSE)、第三者素材・別条件は[NOTICE.md](NOTICE.md)を確認してください。
 
 ## 用意するもの
 
